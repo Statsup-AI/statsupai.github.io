@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MNWMDVH7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmaceutical Stock Prediction Appendix | STAI-X Challenge 2027</title>
+    <meta name="description" content="Submission format, scoring details, and the fixed 60-stock list for STAI-X 2027 Pharmaceutical Stock Prediction.">
+    <link rel="icon" type="image/png" href="../img/staix-logo.png">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B4T6CHG4PS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-B4T6CHG4PS');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=Inter:wght@400;600;700;800&family=Open+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=2027-footer">
+    <link rel="stylesheet" href="challenge.css">
+    <script src="resource-links.js" defer></script>
+</head>
+<body class="text-gray-900 flex flex-col min-h-screen">
+
+    <nav class="glass-nav fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <img src="../img/staix-logo.png" alt="STAI-X Logo" class="h-10 w-auto">
+                <span class="text-2xl font-semibold tracking-tight text-gray-900">STAI-X 2027</span>
+            </div>
+            <!-- Hamburger (mobile only) -->
+            <button id="nav-toggle" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <span class="block w-6 h-0.5 bg-gray-700 rounded"></span>
+                <span class="block w-6 h-0.5 bg-gray-700 rounded"></span>
+                <span class="block w-6 h-0.5 bg-gray-700 rounded"></span>
+            </button>
+
+            <!-- Desktop links (hidden below lg) -->
+            <div class="hidden lg:flex items-center gap-x-6 text-sm font-medium text-gray-600 leading-tight text-center">
+                <a href="index.html" class="nav-link hover:text-gray-900">Home</a>
+                <a href="challenge.html" class="nav-link text-[#4682B4]">Challenge</a>
+                <a href="organizers.html" class="nav-link hover:text-gray-900">Organizers</a>
+                <div class="relative group">
+                    <button type="button" class="nav-link cursor-pointer" aria-controls="cfp-desktop-menu">Call for Papers<br>&amp; Late-Breaking Extended Abstracts ▾</button>
+                    <div id="cfp-desktop-menu" class="absolute left-0 top-full hidden group-hover:block group-focus-within:block pt-2 z-50">
+                        <div class="bg-white rounded-lg shadow-lg border border-gray-100 min-w-[180px]">
+                            <a href="call-for-papers.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#4682B4] rounded-t-lg">Call for Papers &amp; Late-Breaking Extended Abstracts</a>
+                            <a href="submission-guide.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#4682B4]">Submission Guide</a>
+                            <a href="faq.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#4682B4] rounded-b-lg">FAQ</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="mailto:staix.contact@gmail.com" class="nav-link text-gray-500 hover:text-gray-600">Contact</a>
+            </div>
+        </div>
+
+        <!-- Mobile menu (hidden at lg+) -->
+        <div id="mobile-menu" class="lg:hidden px-6 text-sm font-medium text-gray-600">
+            <a href="index.html" class="block py-2 nav-link">Home</a>
+            <a href="challenge.html" class="block py-2 nav-link text-[#4682B4]">Challenge</a>
+            <a href="organizers.html" class="block py-2 nav-link">Organizers</a>
+            <div>
+                <button type="button" class="mobile-submenu-toggle w-full text-left py-2 nav-link flex justify-between items-center" aria-controls="cfp-mobile-menu" aria-expanded="false">
+                    Call for Papers &amp; Late-Breaking Extended Abstracts
+                    <svg class="w-4 h-4 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div id="cfp-mobile-menu" class="mobile-submenu pl-4">
+                    <a href="call-for-papers.html" class="block py-2 nav-link">Call for Papers &amp; Late-Breaking Extended Abstracts</a>
+                    <a href="submission-guide.html" class="block py-2 nav-link">Submission Guide</a>
+                    <a href="faq.html" class="block py-2 nav-link">FAQ</a>
+                </div>
+            </div>
+            <a href="mailto:staix.contact@gmail.com" class="block py-2 nav-link text-gray-500">Contact</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-6 md:px-12 mt-24 mb-24 w-full" id="main">
+        <div class="space-y-12">
+            <section class="glass-card p-8 md:p-10 space-y-4 text-gray-700 text-base md:text-lg leading-relaxed" id="stock-appendix">
+                <a class="text-[#315f86] font-semibold hover:underline" href="challenge.html#stock-prediction">Back to Pharmaceutical Stock Prediction</a>
+                <h1 class="section-heading">Pharmaceutical Stock Prediction Appendix</h1>
+                <nav aria-label="Appendix sections" class="flex flex-wrap gap-x-6 gap-y-2">
+                    <a class="text-[#315f86] font-semibold hover:underline" href="#format">Submission format</a>
+                    <a class="text-[#315f86] font-semibold hover:underline" href="#scoring">Scoring details</a>
+                    <a class="text-[#315f86] font-semibold hover:underline" href="#stock-list">Stock list</a>
+                </nav>
+                <h2 id="target" class="scroll-mt-28 text-2xl font-bold text-gray-900 pt-3">Target and units</h2>
+                <p>For trading day t and stock i, let A(t,i) be the adjusted closing price. The index t−1 refers to the preceding trading session, including across weekends and holidays. The simple daily return is:</p>
+                <p class="font-mono text-sm md:text-base">r(t,i) = [A(t,i) − A(t−1,i)] / A(t−1,i)</p>
+                <h2 id="format" class="scroll-mt-28 text-2xl font-bold text-gray-900 pt-3">Submission format</h2>
+                <p>Submit predictions/YYYY-MM-DD.csv with one row per stock. Include a point prediction and the 25th and 75th percentiles, which form the central 50% prediction interval. The columns are:</p>
+                <div class="overflow-x-auto rounded-xl">
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Field</th>
+                                <th scope="col">Meaning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>target_date</td>
+                                <td>Target trading date as YYYY-MM-DD.</td>
+                            </tr>
+                            <tr>
+                                <td>ticker</td>
+                                <td>Exact symbol from the official daily template.</td>
+                            </tr>
+                            <tr>
+                                <td>prediction</td>
+                                <td>Point prediction of the simple daily return, with exactly four decimal places.</td>
+                            </tr>
+                            <tr>
+                                <td>q25</td>
+                                <td>25th percentile of the return distribution, with exactly four decimal places.</td>
+                            </tr>
+                            <tr>
+                                <td>q75</td>
+                                <td>75th percentile of the return distribution, with exactly four decimal places.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <pre class="overflow-x-auto rounded-xl bg-white/60 p-4 text-sm">
+<code>Example:
+target_date,ticker,prediction,q25,q75
+2027-03-01,PFE,0.0010,-0.0120,0.0140</code></pre>
+                <p>Write every prediction, q25, and q75 value with exactly four decimal places.</p>
+                <h2 id="scoring" class="scroll-mt-28 text-2xl font-bold text-gray-900 pt-3">Scoring details</h2>
+                <p>After that session closes, organizers record the realized returns. Each trading day appends a row to the prediction and realization matrices, with one column per stock.</p>
+                <p>Teams are ranked by the mean absolute error between these two matrices. Uncertainty Quantification is assessed through the empirical coverage and average width of the 50% prediction intervals.</p>
+                <p>Let P be the prediction matrix and R the realization matrix. Both have T rows for trading days and N columns for stocks, with N = 60. Each stock-day entry receives equal weight.</p>
+                <h3 class="text-xl font-bold text-gray-900 pt-3">Point forecasts</h3>
+                <p>The primary ranking measure is mean absolute error across the two matrices. Lower values indicate better predictive accuracy.</p>
+                <p class="font-mono text-sm md:text-base">MAE(P,R) = (1 / (TN)) ∑ₜ₌₁ᵀ ∑ᵢ₌₁ᴺ |p(t,i) − r(t,i)|</p>
+                <p>Here p(t,i) is the submitted point prediction and r(t,i) is the realized return. A missing point prediction is filled with 0.0000.</p>
+                <h3 class="text-xl font-bold text-gray-900 pt-3">Prediction intervals</h3>
+                <p>Empirical coverage is the fraction of realized returns that fall within the submitted 50% prediction intervals. Mean width is the average upper endpoint minus lower endpoint. We report both quantities across trading days and stocks, looking for coverage close to 50% and narrower intervals at comparable coverage.</p>
+                <p>How interval coverage and width contribute to award decisions remains under discussion.</p>
+                <h2 id="stock-list" class="scroll-mt-28 text-2xl font-bold text-gray-900 pt-3">Stock list</h2>
+                <p>The challenge uses the 60 tickered equity holdings in State Street’s SPDR S&amp;P Pharmaceuticals ETF (XPH) file dated November 6, 2026. The stock list remains fixed for the challenge.</p>
+                <p>All listed stock prices are quoted in USD.</p>
+                <p>Names and tickers below follow the issuer’s holdings file. Source: <a class="text-[#315f86] font-semibold hover:underline" href="https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xph.xlsx">State Street XPH holdings file</a>. Retrieved November 9, 2026.</p>
+                <div class="overflow-x-auto rounded-xl">
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Ticker</th>
+                                <th scope="col">Company name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ACRS</td>
+                                <td>ACLARIS THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ALMS</td>
+                                <td>ALUMIS INC</td>
+                            </tr>
+                            <tr>
+                                <td>AMLX</td>
+                                <td>AMYLYX PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>AMPH</td>
+                                <td>AMPHASTAR PHARMACEUTICALS IN</td>
+                            </tr>
+                            <tr>
+                                <td>AMRX</td>
+                                <td>AMNEAL PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ANIP</td>
+                                <td>ANI PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ANRO</td>
+                                <td>ALTO NEUROSCIENCE INC</td>
+                            </tr>
+                            <tr>
+                                <td>AQST</td>
+                                <td>AQUESTIVE THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ARVN</td>
+                                <td>ARVINAS INC</td>
+                            </tr>
+                            <tr>
+                                <td>AVLN</td>
+                                <td>AVALYN PHARMA INC</td>
+                            </tr>
+                            <tr>
+                                <td>AXSM</td>
+                                <td>AXSOME THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>BIOA</td>
+                                <td>BIOAGE LABS INC</td>
+                            </tr>
+                            <tr>
+                                <td>BMY</td>
+                                <td>BRISTOL MYERS SQUIBB CO</td>
+                            </tr>
+                            <tr>
+                                <td>COLL</td>
+                                <td>COLLEGIUM PHARMACEUTICAL INC</td>
+                            </tr>
+                            <tr>
+                                <td>CORT</td>
+                                <td>CORCEPT THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>CRMD</td>
+                                <td>CORMEDIX INC</td>
+                            </tr>
+                            <tr>
+                                <td>CTNM</td>
+                                <td>CONTINEUM THERAPEUTICS INC A</td>
+                            </tr>
+                            <tr>
+                                <td>DFTX</td>
+                                <td>DEFINIUM THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ELAN</td>
+                                <td>ELANCO ANIMAL HEALTH INC</td>
+                            </tr>
+                            <tr>
+                                <td>ELVN</td>
+                                <td>ENLIVEN THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>EOLS</td>
+                                <td>EVOLUS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ETON</td>
+                                <td>ETON PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>EWTX</td>
+                                <td>EDGEWISE THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>EYPT</td>
+                                <td>EYEPOINT INC</td>
+                            </tr>
+                            <tr>
+                                <td>HRMY</td>
+                                <td>HARMONY BIOSCIENCES HOLDINGS</td>
+                            </tr>
+                            <tr>
+                                <td>HROW</td>
+                                <td>HARROW INC</td>
+                            </tr>
+                            <tr>
+                                <td>INVA</td>
+                                <td>INNOVIVA INC</td>
+                            </tr>
+                            <tr>
+                                <td>JAZZ</td>
+                                <td>JAZZ PHARMACEUTICALS PLC</td>
+                            </tr>
+                            <tr>
+                                <td>JNJ</td>
+                                <td>JOHNSON + JOHNSON</td>
+                            </tr>
+                            <tr>
+                                <td>LBRX</td>
+                                <td>LB PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>LGND</td>
+                                <td>LIGAND PHARMACEUTICALS</td>
+                            </tr>
+                            <tr>
+                                <td>LLY</td>
+                                <td>ELI LILLY + CO</td>
+                            </tr>
+                            <tr>
+                                <td>LQDA</td>
+                                <td>LIQUIDIA CORP</td>
+                            </tr>
+                            <tr>
+                                <td>LXRX</td>
+                                <td>LEXICON PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>MANE</td>
+                                <td>VERADERMICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>MAZE</td>
+                                <td>MAZE THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>MBX</td>
+                                <td>MBX BIOSCIENCES INC</td>
+                            </tr>
+                            <tr>
+                                <td>MRK</td>
+                                <td>MERCK + CO. INC.</td>
+                            </tr>
+                            <tr>
+                                <td>NUVB</td>
+                                <td>NUVATION BIO INC</td>
+                            </tr>
+                            <tr>
+                                <td>OCUL</td>
+                                <td>OCULAR THERAPEUTIX INC</td>
+                            </tr>
+                            <tr>
+                                <td>OGN</td>
+                                <td>ORGANON + CO</td>
+                            </tr>
+                            <tr>
+                                <td>OMER</td>
+                                <td>OMEROS CORP</td>
+                            </tr>
+                            <tr>
+                                <td>PAHC</td>
+                                <td>PHIBRO ANIMAL HEALTH CORP A</td>
+                            </tr>
+                            <tr>
+                                <td>PBH</td>
+                                <td>PRESTIGE CONSUMER HEALTHCARE</td>
+                            </tr>
+                            <tr>
+                                <td>PCRX</td>
+                                <td>PACIRA BIOSCIENCES INC</td>
+                            </tr>
+                            <tr>
+                                <td>PFE</td>
+                                <td>PFIZER INC</td>
+                            </tr>
+                            <tr>
+                                <td>PHAT</td>
+                                <td>PHATHOM PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>PRGO</td>
+                                <td>PERRIGO CO PLC</td>
+                            </tr>
+                            <tr>
+                                <td>RAPP</td>
+                                <td>RAPPORT THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>RLMD</td>
+                                <td>RELMADA THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>RPRX</td>
+                                <td>ROYALTY PHARMA PLC  CL A</td>
+                            </tr>
+                            <tr>
+                                <td>SEPN</td>
+                                <td>SEPTERNA INC</td>
+                            </tr>
+                            <tr>
+                                <td>SUPN</td>
+                                <td>SUPERNUS INC</td>
+                            </tr>
+                            <tr>
+                                <td>TARS</td>
+                                <td>TARSUS PHARMACEUTICALS INC</td>
+                            </tr>
+                            <tr>
+                                <td>TRVI</td>
+                                <td>TREVI THERAPEUTICS INC</td>
+                            </tr>
+                            <tr>
+                                <td>VTRS</td>
+                                <td>VIATRIS INC</td>
+                            </tr>
+                            <tr>
+                                <td>WVE</td>
+                                <td>WAVE LIFE SCIENCES INC</td>
+                            </tr>
+                            <tr>
+                                <td>XERS</td>
+                                <td>XERIS BIOPHARMA HOLDINGS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ZTS</td>
+                                <td>ZOETIS INC</td>
+                            </tr>
+                            <tr>
+                                <td>ZVRA</td>
+                                <td>ZEVRA THERAPEUTICS INC</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <a class="text-[#315f86] font-semibold hover:underline" href="challenge.html#stock-prediction">Back to Pharmaceutical Stock Prediction</a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="mt-auto py-12 border-t border-gray-100 bg-white/80 backdrop-blur-md text-xs text-gray-500">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>STAI-X<span>'27</span></h3>
+          <p>
+            To integrate statistics and artificial intelligence to accelerate trustworthy cross-domain discovery, innovation, and real-world impact.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <div class="footer-pages-grid">
+            <a href="index.html">Home</a>
+            <a href="challenge.html">Challenge</a>
+            <a href="organizers.html">Organizers</a>
+            <a href="call-for-papers.html">Call for Papers &amp; Late-Breaking Extended Abstracts</a>
+            <a href="submission-guide.html">Submission Guide</a>
+            <a href="faq.html">FAQ</a>
+            <a href="mailto:staix.contact@gmail.com">Contact</a>
+          </div>
+        </div>
+        <div class="footer-contact" data-volunteers>
+          <h4>Volunteers</h4>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>For inquiries about the conference:</p>
+          <p><a href="mailto:staix.contact@gmail.com">staix.contact@gmail.com</a></p>
+          <p style="margin-top: 16px;">University of Chicago<br>Chicago, IL</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2027 STAI-X. All rights reserved.</p>
+        <p>In association with <a href="https://StatsUpAI.org" style="color: #4682B4;">StatsUpAI.org</a></p>
+      </div>
+    </div>
+  </footer>
+
+
+    <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="bjb2Q2kGhWxjN60LnmpUD";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+    <script>
+  document.getElementById('nav-toggle').addEventListener('click', function() {
+    var isOpen = document.getElementById('mobile-menu').classList.toggle('open');
+    this.setAttribute('aria-expanded', String(isOpen));
+  });
+</script>
+    <script>
+        document.querySelectorAll('.mobile-submenu-toggle').forEach(function (button) {
+            button.addEventListener('click', function () {
+                var isOpen = this.nextElementSibling.classList.toggle('open');
+                this.setAttribute('aria-expanded', String(isOpen));
+                this.querySelector('svg').classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>

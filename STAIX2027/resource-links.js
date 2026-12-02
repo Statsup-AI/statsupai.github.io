@@ -35,7 +35,7 @@
         },
         'challenge-registration': {
             label: 'Challenge team registration',
-            url: null,
+            url: 'https://docs.google.com/forms/d/e/1FAIpQLSe2PojUjLYu88ZKHpliXz0lcm9n21f-zqCGuKx6b8nCnX5t2w/viewform',
             previousUrl: 'https://forms.gle/S25CpcJfP3EdfzjG9'
         },
         'challenge-competition': {

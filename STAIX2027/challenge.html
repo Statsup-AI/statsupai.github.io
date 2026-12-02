@@ -10,6 +10,7 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>STAI-X Challenge 2027</title>
+    <meta name="description" content="Registration, dates, and rules for the STAI-X 2027 AI Agent Challenge and Pharmaceutical Stock Prediction.">
     <link rel="icon" type="image/png" href="../img/staix-logo.png">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B4T6CHG4PS"></script>
@@ -24,253 +25,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=Inter:wght@400;600;700;800&family=Open+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css?v=2027-footer">
-    <style>
-        :root {
-            --ink: #1d2528;
-            --muted: #5f6769;
-            --paper: #fbf7ef;
-            --panel: rgba(255, 252, 246, 0.86);
-            --line: rgba(29, 37, 40, 0.13);
-            --blue: #315f86;
-            --blue-dark: #1f486d;
-            --gold: #b58b2f;
-            --wash: #e8f0f3;
-        }
-
-        h1, h2, h3, .footer-brand h3 {
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        .glass-card {
-            position: relative;
-            overflow: hidden;
-            background: var(--panel);
-            border: 1px solid var(--line);
-            border-radius: 30px;
-            box-shadow: 0 24px 80px rgba(31, 72, 109, 0.10);
-            backdrop-filter: blur(20px);
-        }
-        .glass-card::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            border-radius: inherit;
-            background:
-                linear-gradient(120deg, rgba(255,255,255,0.42), transparent 32%),
-                radial-gradient(circle at top right, rgba(49, 95, 134, 0.09), transparent 38%);
-        }
-        .glass-card > * {
-            position: relative;
-            z-index: 1;
-        }
-        .section-heading {
-            display: inline-flex;
-            align-items: center;
-            gap: 14px;
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 700;
-            letter-spacing: -0.025em;
-            color: var(--ink);
-            margin-bottom: 24px;
-        }
-        .section-heading::after {
-            content: "";
-            width: 72px;
-            height: 1px;
-            background: linear-gradient(90deg, var(--gold), transparent);
-        }
-
-        .award-card {
-            background: rgba(255, 255, 255, 0.52);
-            border-radius: 22px;
-            padding: 24px;
-            border: 1px solid var(--line);
-            min-height: 170px;
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-        }
-        .award-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 18px 40px rgba(31, 72, 109, 0.10);
-        }
-        .award-card h3 {
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: var(--blue-dark);
-            margin-bottom: 8px;
-        }
-        .award-card p {
-            font-size: 0.98rem;
-            color: var(--muted);
-            line-height: 1.6;
-            margin: 0;
-        }
-
-        .step-item {
-            display: flex;
-            gap: 16px;
-            align-items: flex-start;
-            padding: 18px 0;
-            border-bottom: 1px solid var(--line);
-            color: var(--muted);
-            line-height: 1.7;
-        }
-        .step-item:last-child { border-bottom: none; }
-        .step-num {
-            flex-shrink: 0;
-            width: 32px; height: 32px;
-            background: transparent;
-            color: var(--blue);
-            border-radius: 50%;
-            border: 1px solid rgba(49, 95, 134, 0.35);
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 0.82rem;
-            font-weight: 700;
-            display: flex; align-items: center; justify-content: center;
-            margin-top: 1px;
-        }
-
-        code.inline-code {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-            font-size: 0.88em;
-            background: rgba(49, 95, 134, 0.10);
-            color: var(--blue-dark);
-            padding: 2px 6px;
-            border-radius: 4px;
-            white-space: nowrap;
-        }
-
-        .styled-table {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            font-size: 0.95rem;
-            overflow: hidden;
-            border: 1px solid var(--line);
-            border-radius: 18px;
-        }
-        .styled-table thead tr {
-            background: var(--ink);
-            color: #fffaf0;
-        }
-        .styled-table th {
-            font-family: 'Source Sans 3', sans-serif;
-            font-weight: 600;
-            padding: 14px 18px;
-            text-align: left;
-            font-size: 0.9rem;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-        }
-        .styled-table td {
-            padding: 14px 18px;
-            color: var(--muted);
-            border-bottom: 1px solid var(--line);
-            background: rgba(255,255,255,0.5);
-        }
-        .styled-table tbody tr:last-child td { border-bottom: none; }
-        .styled-table tbody tr:hover td { background: rgba(232, 240, 243, 0.82); }
-        .styled-table td strong { color: var(--blue-dark); }
-
-        .limit-card {
-            background: rgba(255,255,255,0.56);
-            border: 1px solid var(--line);
-            border-radius: 18px;
-            padding: 18px;
-            text-align: center;
-        }
-        .limit-label {
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            color: var(--blue);
-            margin-bottom: 6px;
-        }
-        .limit-value {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--ink);
-        }
-
-        .integrity-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-            padding: 12px 0;
-            border-bottom: 1px solid var(--line);
-            color: var(--muted);
-            line-height: 1.65;
-        }
-        .integrity-item:last-child { border-bottom: none; }
-        .integrity-dot {
-            width: 8px; height: 8px;
-            background: var(--gold);
-            border-radius: 50%;
-            flex-shrink: 0;
-            margin-top: 8px;
-        }
-
-        .rules-list { padding-left: 20px; margin: 8px 0 12px; }
-        .rules-list li {
-            color: var(--muted);
-            line-height: 1.7;
-            margin-bottom: 6px;
-        }
-        .rules-list li::marker { color: var(--gold); }
-
-        .hero-eyebrow {
-            display: inline-block;
-            font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 2.8px;
-            text-transform: uppercase;
-            color: var(--gold);
-            margin-bottom: 14px;
-        }
-        .accent-em {
-            font-style: normal;
-            color: var(--blue);
-        }
-        .hero-title {
-            font-family: 'Cormorant Garamond', serif;
-            letter-spacing: -0.035em;
-        }
-        .btn-primary {
-            display: inline-block;
-            padding: 12px 28px;
-            background: var(--ink);
-            color: #fff !important;
-            font-size: 0.95rem;
-            font-weight: 600;
-            border-radius: 999px;
-            text-decoration: none;
-            transition: 0.25s ease;
-            letter-spacing: 0.3px;
-        }
-        .btn-primary:hover { background: var(--blue-dark); transform: translateY(-1px); }
-        .btn-outline {
-            display: inline-block;
-            padding: 12px 28px;
-            border: 1.5px solid rgba(49, 95, 134, 0.35);
-            color: var(--blue-dark) !important;
-            font-size: 0.95rem;
-            font-weight: 600;
-            border-radius: 999px;
-            text-decoration: none;
-            transition: 0.25s ease;
-            background: rgba(255,255,255,0.42);
-        }
-        .btn-outline:hover { border-color: var(--blue); background: var(--wash); }
-        .rule-note {
-            border-left: 1px solid var(--gold);
-            padding-left: 18px;
-            color: var(--muted);
-            line-height: 1.75;
-        }
-    
-    
-    </style>
+    <link rel="stylesheet" href="challenge.css">
+    <script src="challenge-tracks.js" defer></script>
     <script src="resource-links.js" defer></script>
 </head>
 <body class="text-gray-900 flex flex-col min-h-screen">
@@ -334,14 +90,12 @@
             <li><a href="#awards" data-target="awards"><span class="dot" aria-hidden="true"></span><span class="label">Awards Summary</span></a></li>
             <li><a href="#participate" data-target="participate"><span class="dot" aria-hidden="true"></span><span class="label">How to Participate</span></a></li>
             <li><a href="#dates" data-target="dates"><span class="dot" aria-hidden="true"></span><span class="label">Key Dates</span></a></li>
-            <li><a href="#rules" data-target="rules"><span class="dot" aria-hidden="true"></span><span class="label">Participant Rules</span></a></li>
+            <li><a href="#rules" data-target="rules"><span class="dot" aria-hidden="true"></span><span class="label">Participation Rules</span></a></li>
         </ul>
     </nav>
 
-
-    <main class="flex-grow max-w-7xl mx-auto px-6 md:px-12 mt-24 mb-24 w-full">
+    <main class="flex-grow max-w-7xl mx-auto px-6 md:pl-40 md:pr-12 2xl:pl-12 mt-24 mb-24 w-full" id="main">
         <div class="space-y-12">
-
             <!-- Hero -->
             <section class="scroll-mt-28">
                 <div class="glass-card p-8 md:p-12 text-center max-w-5xl mx-auto">
@@ -349,221 +103,260 @@
                     <h1 class="hero-title text-4xl md:text-5xl lg:text-6xl font-bold text-gray-950 leading-tight mb-5">
                         STAI-X Challenge 2027
                     </h1>
-                    <p class="text-base md:text-lg font-semibold text-[#4682B4] mb-5">Supported by Jump Trading</p>
-                    <p class="text-lg text-gray-700 leading-relaxed mb-8 max-w-3xl mx-auto">
-                        A statistics and AI challenge for autonomous data analysis
-                        and reusable statistical agents.
-                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-8 max-w-3xl mx-auto">AI Agent Challenge and Pharmaceutical Stock Prediction</p>
                     <div class="flex flex-wrap gap-3 justify-center">
-                        <a href="not-available.html?resource=challenge-registration" data-resource="challenge-registration" class="btn-outline">Register Team</a>
-                        <a href="not-available.html?resource=challenge-competition" data-resource="challenge-competition" class="btn-outline">Join Competition</a>
-                        <a href="mailto:staix.contact@gmail.com" class="btn-outline">Contact Us</a>
+                        <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe2PojUjLYu88ZKHpliXz0lcm9n21f-zqCGuKx6b8nCnX5t2w/viewform" data-resource="challenge-registration">Register for the Challenge</a>
+                        <a class="btn-outline" href="#participate">How to Participate</a>
+                        <a class="btn-outline" href="#problem">View Challenges</a>
                     </div>
                 </div>
             </section>
-
             <!-- Problem Statement -->
-            <section id="problem" class="scroll-mt-28">
+            <section class="scroll-mt-28" id="problem">
                 <div class="glass-card p-8 md:p-10">
-                    <h2 class="section-heading">Problem Statement</h2>
-                    <div class="space-y-4 text-gray-700 text-base md:text-lg leading-relaxed">
-                        <p>
-                            The STAI-X Challenge invites participants to develop integrated statistical and AI-driven solutions
-                            for a high-impact public health problem: <strong class="text-gray-900">forecasting state-level rates of suspected nonfatal
-                            overdose emergency department visits</strong>. Drug overdose remains a leading cause of injury-related
-                            mortality in the United States, and timely, accurate surveillance is critical for public health response.  Participants harness a broad array of public signals: social determinants of health, environmental exposures, digital behavioral indicators
-                            and clinical syndromic surveillance to forecast.
-                        </p>
+                    <h2 class="section-heading" id="problem-title">Problem Statement</h2>
+                    <div class="grid gap-4 md:grid-cols-2">
+                        <a class="award-card block" href="#ai-agent">
+                            <h3>AI Agent Challenge</h3>
+                            <p>STAI-X 2027 invites teams to build AI agents that evaluate statistics and biostatistics papers. The challenge focuses on supporting editors and associate editors to decide which papers deserve closer attention. The central challenge is scientific judgment: identify work with substantial statistical contributions, explain why it matters, and assess whether it merits further expert review.</p>
+                        </a>
+                        <a class="award-card block" href="#stock-prediction">
+                            <h3>Pharmaceutical Stock Prediction</h3>
+                            <p>The STAI-X 2027 Data Challenge invites teams to forecast daily returns for a fixed set of U.S.-listed pharmaceutical stocks. Teams build a complete data science workflow, from discovering useful data sources and identifying predictors to submitting forecasts before future market outcomes are known. We encourage teams to explore how AI can help extract useful information from new data sources. Each forecast includes a point prediction and a 50% prediction interval.</p>
+                        </a>
                     </div>
                 </div>
             </section>
-
             <!-- Awards Summary -->
-            <section id="awards" class="scroll-mt-28">
+            <section aria-labelledby="awards-title" class="scroll-mt-28" id="awards">
                 <div class="glass-card p-8 md:p-10">
-                    <h2 class="section-heading">Awards Summary</h2>
-                    <div class="grid gap-4 md:grid-cols-3">
+                    <h2 class="section-heading" id="awards-title">Awards Summary</h2>
+                    <div class="grid gap-4 md:grid-cols-2">
                         <div class="award-card">
-                            <h3>Award A — Leaderboard Excellence</h3>
-                            <p>Work on a public health-related data prediction task and get the best performance.</p>
-                            <p class="mt-3 text-sm"><strong>Winners:</strong> BiosForce; FQGroup; kkkkk. <strong>Honorable Mention:</strong> BostonCowboys.</p>
+                            <h3>AI Agent Challenge</h3>
+                            <p>An expert panel selects teams to present their agents, runs selected agents on a subset of evaluation papers, and decides awards through discussion. The panel evaluates each agent’s overall performance, with particular attention to contribution and significance, the supporting evidence, and usefulness to editors.</p>
                         </div>
                         <div class="award-card">
-                            <h3>Award B — AI Automation</h3>
-                            <p>Develop a general-purpose AI-driven automated data analysis pipeline.</p>
-                            <p class="mt-3 text-sm"><strong>Winners:</strong> kkkkk; Badgers; Sentinelle. <strong>Honorable Mentions:</strong> StaBio; BIG-S2-C.</p>
-                        </div>
-                        <div class="award-card">
-                            <h3>Award C — Statistical Agents</h3>
-                            <p>Develop all kinds of statistical analysis agents and skills.</p>
-                            <p class="mt-3 text-sm"><strong>Winners:</strong> Biostat-Superpowers; DGPForge; Sentinelle. <strong>Honorable Mention:</strong> Distill_Agent.</p>
+                            <h3>Pharmaceutical Stock Prediction</h3>
+                            <p>The leaderboard ranks forecast accuracy by mean absolute error (MAE). For the main award, the committee also looks for substantial work by the team, from acquiring data to building, testing, and improving its model. A submission that simply relays an existing service’s forecasts does not qualify for the main award. The committee may also recognize creative or efficient uses of AI in a separate award.</p>
                         </div>
                     </div>
                 </div>
             </section>
-
             <!-- How to Participate -->
-            <section id="participate" class="scroll-mt-28">
+            <section aria-labelledby="participation-title" class="scroll-mt-28" id="participate">
                 <div class="glass-card p-8 md:p-10">
-                    <h2 class="section-heading">How to Participate</h2>
-                    <div>
-                        <div class="step-item">
-                            <span class="step-num">1</span>
-                            <span>Read the <a href="not-available.html?resource=challenge-rules" data-resource="challenge-rules" class="text-[#315f86] font-semibold">competition rules</a> carefully.</span>
-                        </div>
-                        <div class="step-item">
-                            <span class="step-num">2</span>
-                            <span>Assemble your team up to 4 members.</span>
-                        </div>
-                        <div class="step-item">
-                            <span class="step-num">3</span>
-                            <span>
-                                Decide your award track(s) and you can attend all tracks.
-                                <br>• <strong class="text-gray-900">Award A: Leaderboard Excellence.</strong> Submit a Kaggle notebook that writes a valid prediction file.
-                                <br>• <strong class="text-gray-900">Award B: AI Automation.</strong> Must attend Award A as the case to illustrate the performance of your AI pipeline hosted on Github repository.
-                                <br>• <strong class="text-gray-900">Award C: Statistical Agents.</strong> Publish a Kaggle Discussion post with the Github repository link.
-                            </span>
-                        </div>
-                        <div class="step-item">
-                            <span class="step-num">4</span>
-                            <span>Complete the official <a href="not-available.html?resource=challenge-registration" data-resource="challenge-registration" class="text-[#315f86] font-semibold">registration form</a> before submitting to any award track. Registration closes <strong class="text-gray-900">[TBD]</strong>.</span>
-                        </div>
-                        <div class="step-item">
-                            <span class="step-num">5</span>
-                            <span>Join the Kaggle competition using the <a href="not-available.html?resource=challenge-competition" data-resource="challenge-competition" class="text-[#315f86] font-semibold">competition link</a>. Only registered teams are qualified for awards. The competition will be open from <strong class="text-gray-900">[TBD]</strong> to <strong class="text-gray-900">[TBD]</strong>.</span>
-                        </div>
-                        <div class="step-item">
-                            <span class="step-num">6</span>
-                            <span>Deadline for all award submissions is <strong class="text-gray-900">[TBD]</strong>.</span>
-                        </div>
-                    </div>
+                    <h2 class="section-heading" id="participation-title">How to Participate</h2>
+                    <ol>
+                        <li class="step-item">
+                            <span aria-hidden="true" class="step-num">1</span>
+                            <div class="space-y-2">
+                                <p>Read the <a class="text-[#315f86] font-semibold hover:underline" href="#rules">competition rules</a> carefully.</p>
+                            </div>
+                        </li>
+                        <li class="step-item">
+                            <span aria-hidden="true" class="step-num">2</span>
+                            <div class="space-y-2">
+                                <p>Participation is open to individuals and teams worldwide. The maximum team size is four. Each person may use one competition account; multiple accounts disqualify affiliated submissions.</p>
+                                <p>Sponsor employees, organizers, and reviewers may participate in exhibition entries but are ineligible for ranking.</p>
+                            </div>
+                        </li>
+                        <li class="step-item">
+                            <span aria-hidden="true" class="step-num">3</span>
+                            <div class="space-y-2">
+                                <p>Decide your award track(s).</p>
+                                <p><a class="text-[#315f86] font-semibold hover:underline" href="#ai-agent">AI Agent Challenge</a> and <a class="text-[#315f86] font-semibold hover:underline" href="#stock-prediction">Pharmaceutical Stock Prediction</a></p>
+                            </div>
+                        </li>
+                        <li class="step-item">
+                            <span aria-hidden="true" class="step-num">4</span>
+                            <div class="space-y-2">
+                                <p>Every team must complete the <a class="text-[#315f86] font-semibold hover:underline" href="https://docs.google.com/forms/d/e/1FAIpQLSe2PojUjLYu88ZKHpliXz0lcm9n21f-zqCGuKx6b8nCnX5t2w/viewform" data-resource="challenge-registration">official registration form</a> before submitting. Only registered teams are eligible for ranking and awards. Changes to team membership are not allowed once registered.</p>
+                            </div>
+                        </li>
+                        <li class="step-item">
+                            <span aria-hidden="true" class="step-num">5</span>
+                            <div class="space-y-2">
+                                <p>After registration, join the competition through the <a class="text-[#315f86] font-semibold hover:underline" href="not-available.html?resource=challenge-competition" data-resource="challenge-competition">competition link</a>.</p>
+                            </div>
+                        </li>
+                        <li class="step-item">
+                            <span aria-hidden="true" class="step-num">6</span>
+                            <div class="space-y-2">
+                                <p><strong>AI Agent Challenge. </strong>Build your agent using the sample papers and review template, and test the complete submission workflow. Submit your repository, fixed code version, technical report, and demonstration through the competition platform by the final deadline.</p>
+                                <p><strong>Pharmaceutical Stock Prediction. </strong>Join the competition platform, obtain the stock practice data and submission template, and complete the rehearsal. Build a forecasting workflow and submit daily forecasts together with the code used to generate them through the overnight submission channel.</p>
+                                <a class="text-[#315f86] font-semibold hover:underline" href="#dates">Key dates for each award track</a>
+                            </div>
+                        </li>
+                    </ol>
+                    <p class="rule-note mt-4">Competition submission links are pending.</p>
                 </div>
             </section>
-
             <!-- Key Dates -->
-            <section id="dates" class="scroll-mt-28">
+            <section aria-labelledby="dates-title" class="scroll-mt-28" id="dates">
                 <div class="glass-card p-8 md:p-10">
-                    <h2 class="section-heading">Key Dates</h2>
-                    <div class="overflow-x-auto rounded-xl">
-                        <table class="styled-table">
-                            <thead>
-                                <tr>
-                                    <th>Phase</th>
-                                    <th>Dates</th>
-                                    <th>Activity</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td><strong>Registration Deadline</strong></td><td>[TBD]</td><td>Teams must register before submitting to any award track.</td></tr>
-                                <tr><td><strong>Phase I — Competition</strong></td><td>[TBD]</td><td>All award submissions are due <strong>[TBD]</strong>.</td></tr>
-                                <tr><td><strong>Phase II — Evaluation</strong></td><td>[TBD]</td><td>The committee reviews award participants and determines winners.</td></tr>
-                                <tr><td><strong>Phase III — Announcement</strong></td><td>[TBD]</td><td>Winners announced.</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Participant Rules -->
-            <section id="rules" class="scroll-mt-28">
-                <div class="glass-card p-8 md:p-10">
-                    <h2 class="section-heading">Participant Rules</h2>
-
-                    <!-- 1. Eligibility -->
-                    <div class="space-y-8">
-                        <div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-3">1. Eligibility &amp; Registration</h3>
-                            <ul class="rules-list list-disc">
-                                <li>Open to individuals and teams worldwide.</li>
-                                <li>One Kaggle account per person. Multi-account participation disqualifies all affiliated submissions.</li>
-                                <li>Maximum team size is <strong class="text-gray-900">4</strong>. Team mergers are not allowed.</li>
-                                <li>Sponsor employees, organizers, and reviewers may participate but are not eligible to be ranked.</li>
-                                <li>Every team must register by <strong class="text-gray-900">[TBD]</strong>. Team membership cannot change after registration.</li>
-                            </ul>
+                    <h2 class="section-heading" id="dates-title">Key Dates</h2>
+                    <div class="grid gap-6 md:grid-cols-2">
+                        <div class="min-w-0">
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">AI Agent Challenge</h3>
+                            <div class="overflow-x-auto rounded-xl">
+                                <table class="styled-table">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Phase</th>
+                                            <th scope="col">Date and activity</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Launch and development</td>
+                                            <td>January 4–June 15, 2027: sample papers, review template, agent development, and submission testing.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Registration closes</td>
+                                            <td>June 14 at 23:59 UTC.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Final submission</td>
+                                            <td>June 15 at 23:59 UTC: repository, fixed commit, technical report, and demonstration.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Evaluation and review</td>
+                                            <td>June 16–30: shortlist selection, team presentations, selected test runs, and award panel decision.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Results</td>
+                                            <td>July 1: announcement of winners.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Conference</td>
+                                            <td>August 6–7, 2027, Chicago: presentations and discussion.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
-
-                        <!-- 2. Data rules -->
-                        <div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-3">2. Data Rules</h3>
-                            <ul class="rules-list list-disc">
-                                <li>The official competition dataset is the only permitted source.</li>
-                                <li>No external data: no web scraping, no third-party datasets, and no attached Kaggle datasets beyond the official competition files.</li>
-                                <li>Do not redistribute the competition data outside Kaggle.</li>
-                            </ul>
-                        </div>
-
-                        <!-- 3. Award A -->
-                        <div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-3">3. Award A — Leaderboard Excellence</h3>
-                            <ul class="rules-list list-disc">
-                                <li>Submit a Kaggle notebook in Python or R that writes a valid <code class="inline-code">submission.csv</code>.</li>
-                                <li>Internet is disabled at evaluation. Notebook size is limited to 1 MB and runtime to 9 hours CPU / 9 hours GPU.</li>
-                                <li>Daily limit: <strong class="text-gray-900">1 submission per team per day</strong>. Each team selects one final submission before the deadline.</li>
-                            </ul>
-                            <p class="rule-note mt-3">
-                                Final ranking combines Stage 1 performance on the current holdout with Stage 2 re-execution on a later window. Each scoring category contributes equally through block-averaged MAE.
-                            </p>
-                        </div>
-
-                        <!-- 4. Award B -->
-                        <div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-3">4. Award B — AI Automation</h3>
-                            <ul class="rules-list list-disc">
-                                <li>Participants for Award B must also enter Award A.</li>
-                                <li>After Phase I, up to the top 20 teams by Stage 1 full-holdout MAE are selected for Award B evaluation.</li>
-                                <li>Add the Award B markdown cell as the first cell of the Award A notebook so reviewers can find team information, GitHub repository, and architecture notes.</li>
-                                <li>Tag the repository commit <code class="inline-code">award-b-submission</code> before <strong class="text-gray-900">[TBD]</strong>.</li>
-                            </ul>
-                        </div>
-
-                        <!-- 6. Award C -->
-                        <div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-3">5. Award C — Statistical Agents</h3>
-                            <ul class="rules-list list-disc">
-                                <li>Publish one Kaggle Discussion post with the title prefix <code class="inline-code">[Award C]</code>.</li>
-                                <li>Add the necessary information in the post so reviewers can find team information, GitHub repository, and architecture notes.</li>
-                                <li>Describe what the statistical agent or skills does in plain language, and include team information.</li>
-                                <li>Include a demo link, architecture summary, and reproducibility link or notebook.</li>
-                                <li>Tag the repository commit <code class="inline-code">award-c-submission</code> before <strong class="text-gray-900">[TBD]</strong>.</li>
-                                <li>Posts must be published by <strong class="text-gray-900">[TBD]</strong>.</li>
-                            </ul>
-                        </div>
-
-                        <!-- 7. General Integrity -->
-                        <div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-3">6. General Integrity Rules</h3>
-                            <div class="mt-3">
-                                <div class="integrity-item">
-                                    <span class="integrity-dot"></span>
-                                    <span><strong class="text-gray-900">Use one identity.</strong> Account sharing, sockpuppets, and multi-account participation are prohibited.</span>
-                                </div>
-                                <div class="integrity-item">
-                                    <span class="integrity-dot"></span>
-                                    <span><strong class="text-gray-900">Keep work reproducible.</strong> Finalist notebooks and agent repositories may be re-run by organizers exactly as submitted.</span>
-                                </div>
-                                <div class="integrity-item">
-                                    <span class="integrity-dot"></span>
-                                    <span><strong class="text-gray-900">Respect data boundaries.</strong> Do not use or redistribute non-official data for the competition.</span>
-                                </div>
-                                <div class="integrity-item">
-                                    <span class="integrity-dot"></span>
-                                    <span><strong class="text-gray-900">No private evaluation discussion.</strong> Questions about rules or evaluation should go through public competition channels.</span>
-                                </div>
-                                <div class="integrity-item">
-                                    <span class="integrity-dot"></span>
-                                    <span><strong class="text-gray-900">Committee decisions are final.</strong> Organizers may disqualify submissions that violate the published rules.</span>
-                                </div>
+                        <div class="min-w-0">
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Pharmaceutical Stock Prediction</h3>
+                            <div class="overflow-x-auto rounded-xl">
+                                <table class="styled-table">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Phase</th>
+                                            <th scope="col">Proposed date and activity</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Launch and development</td>
+                                            <td>January 4, 2027: release rules, stock sample data, examples, and registration.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Rehearsal</td>
+                                            <td>January 11–29: unscored submissions and validation.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Registration closes</td>
+                                            <td>January 31 at 23:59 UTC.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Live forecasting</td>
+                                            <td>Mar 1–July 15: one scored round per U.S. trading day.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Final report</td>
+                                            <td>July 15 at 23:59 UTC: proposed deadline for the final report; requirement and timing to be confirmed.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Committee review</td>
+                                            <td>July 16–30: verify outcomes, reproduction, and award eligibility.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Results</td>
+                                            <td>Aug 1: announce winners.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Conference</td>
+                                            <td>August 6–7, 2027, Chicago: presentations and discussion.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-
+            <!-- Participant Rules -->
+            <section class="scroll-mt-28" id="rules">
+                <div class="glass-card p-8 md:p-10">
+                    <h2 class="section-heading" id="rules-title">Participation Rules</h2>
+                    <div class="grid gap-3 md:grid-cols-2 mb-8" id="track-picker">
+                        <a class="btn-outline text-center" href="#ai-agent" id="choose-ai-agent">AI Agent Challenge</a>
+                        <a class="btn-outline text-center" href="#stock-prediction" id="choose-stock-prediction">Pharmaceutical Stock Prediction</a>
+                    </div>
+                    <section aria-labelledby="choose-ai-agent" class="track-panel space-y-4 text-gray-700 text-base md:text-lg leading-relaxed scroll-mt-28" id="ai-agent">
+                        <h3 class="text-3xl font-bold text-gray-900">AI Agent Challenge</h3>
+                        <p>The challenge includes three required tiers. The tiers increase in difficulty, from quality and reproducibility checks in Tier 1, through scientific quality screening in Tier 2, to contribution and significance assessment in Tier 3. All three tiers are required and graded. Together, they test whether an agent can verify results, identify serious scientific weaknesses, and recognize promising research.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Agent workflow</h4>
+                        <p>Each run starts with one paper and the supporting materials provided for that case. Your agent examines the paper, performs the applicable checks, and returns a readable review with structured results and evidence.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Tier 1 Quality and reproducibility</h4>
+                        <p>Check writing, grammar, and consistency across the text, tables, figures, and reported results. Where code and data are available, identify the results to check, run the materials, and compare the outputs with the paper. Account for every target and explain discrepancies or obstacles. Distinguish reproduced results, failed reproduction, missing materials, restricted access, environment failures, and inapplicable checks. Check simulations in theoretical papers when supplied; record execution checks as inapplicable when there is no executable analysis. If original data are unavailable, explain what can be checked using any synthetic data.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Tier 2 Scientific quality screening</h4>
+                        <p>Scientific quality screening identifies incomprehensible or egregiously low-quality “slop” research. Teams should define the scientific quality criteria their agents use, including the defects that warrant rejection, and explain how those criteria apply to each paper. Examine whether the problem is well defined, the statistical reasoning is coherent, and the evidence supports the claims. Support concerns about slop or paper-mill research with specific scientific evidence.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Tier 3 Contribution and significance</h4>
+                        <p>Contribution assessment asks what a paper adds to statistics or biostatistics and why it deserves attention. Teams should explain how their agents distinguish incremental research from groundbreaking research. Relate the ideas to prior work and assess their methodological or practical value, including whether an application addresses a substantive scientific problem. Explain why a contribution merits further expert review and identify questions that need specialist judgment. A promising idea may deserve attention while its theory or implementation is still developing.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Review stages</h4>
+                        <p>Your agent supports all three review stages. Each case specifies the requested stage, which determines the materials available and how the assessment will be used.</p>
+                        <p>Initial screening: summarize the contribution and recommend whether the paper should advance to full review, explaining the reasons.</p>
+                        <p>Substantive review: examine the statistical assumptions and evidence in depth and give actionable feedback on strengths, limitations, and unresolved questions.</p>
+                        <p>Post-review checking: compare a revision with the earlier paper and reviewer comments, linking each concern to the corresponding change or remaining issue.</p>
+                        <p>Agents provide reports and recommendations to editors and associate editors, who make the editorial decisions. Teams should explain where their agents fit into the review process and how human reviewers can verify findings, question recommendations, and follow up on unresolved issues.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Data and access</h4>
+                        <p>We provide a sample package of papers and available supporting materials, together with a review template and submission examples. Teams use these papers to develop and demonstrate their own assessment criteria. Organizers select a separate confidential set of papers for evaluation.</p>
+                        <p>The sample package may include public preprints and published work, with no label for the quality of the paper.</p>
+                        <p>Each package includes paper.pdf, manifest.json, and the available supplements in materials/. The manifest identifies the paper type, review stage, reproduction targets and tolerances, and permitted data and service access. Revision cases include the earlier paper and review comments.</p>
+                        <p>Agents may access the internet and retrieve literature from public sources such as arXiv. Record source URLs, access times, and passages used. Follow each package’s access policy when using hosted models or external tools, and record any author information recovered during retrieval.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Evaluation, shortlisting, and awards</h4>
+                        <p>An expert panel selects teams to present their agents, runs selected agents on a subset of evaluation papers, and decides awards through discussion. The panel considers assessments across all three tiers, with particular attention to contribution and significance, the supporting evidence, and usefulness to editors.</p>
+                        <p>Shortlisted teams explain their approach, demonstrate its strengths, and discuss its limitations. Presentations may include the agent setup, prompts, and skill files.</p>
+                        <p>The panel forms its own judgments of the evaluation papers and discusses differences before reaching an award decision. Awards and any honorable mentions reflect the panel’s overall assessment.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Community outcome</h4>
+                        <p>We aim to identify useful methods that the community can use and extend. A joint evaluation paper with participating teams may follow, with its scope and contributions agreed after the challenge.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Appendix</h4>
+                        <p id="agent-submission"><a class="text-[#315f86] font-semibold hover:underline" href="challenge-technical-details.html#ai-agent">AI agent submission and technical requirements</a></p>
+                    </section>
+                    <section aria-labelledby="choose-stock-prediction" class="track-panel space-y-4 text-gray-700 text-base md:text-lg leading-relaxed scroll-mt-28" id="stock-prediction">
+                        <h3 class="text-3xl font-bold text-gray-900">Pharmaceutical Stock Prediction</h3>
+                        <p>The task is close-to-close return forecasting for every designated stock. Build your own forecasting model and decide which data to use. You can revise the model as new results arrive.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Daily workflow</h4>
+                        <p>After each trading day closes, update your model with the latest information and predict the next trading day’s closing price, expressed as a daily return, for every stock.</p>
+                        <p>Before the next market session opens, submit your point forecasts and 50% prediction intervals together with the code used to generate them in the same submission.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Target and units</h4>
+                        <p>Express returns as decimal fractions with exactly four digits after the decimal point. The increment 0.0001 equals 0.01 percentage points, or one basis point. For example, +2.00% is 0.0200 and −1.00% is −0.0100. Compute realized returns from the source prices at their available precision, then round to the nearest 0.0001 for scoring.</p>
+                        <p>Use adjusted closing prices that incorporate stock splits and cash-dividend distributions. Stock prices are in USD; returns and interval endpoints are unitless.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Outcome price source</h4>
+                        <p>The proposed outcome source is Yahoo Finance’s historical adjusted close. This data source is used consistently for calibration data and scoring. Participants may use other sources as predictors, but the designated outcome series defines the realized return used for evaluation.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Data</h4>
+                        <p>We will provide one year of adjusted prices and daily returns, where available, so you can calibrate your target calculation against the outcome source. You are free to explore additional data, longer histories, and predictors of your choice.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Daily submissions</h4>
+                        <p>You may automate daily runs and delivery. Your team should design the forecasting workflow and be able to explain how it generates each forecast.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Overnight window</h4>
+                        <p>You may submit at any time during the overnight window before the target trading session: 17:00 on the calendar evening before the target date until 08:00 on the target date, America/New_York, following local daylight-saving time. For example, for a Monday forecast, the window opens Sunday evening.</p>
+                        <p>The submission platform uses the latest submission revision received within the window for that day’s evaluation. Include both the forecasts and the code that generated them in that revision, with brief instructions for running the code.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Evaluation</h4>
+                        <p>We rank teams by the mean absolute error (MAE) of their point forecasts. We average the absolute difference between the predicted and actual return across all stocks and trading days, giving each forecast equal weight. Lower MAE ranks higher. For the 50% prediction intervals, we report how often they contain the actual return and how wide they are on average.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Report, Novelty, and Award</h4>
+                        <p>The leaderboard ranks forecast accuracy by MAE. For the main award, the committee also looks for substantial work by the team, from acquiring data to building, testing, and improving its model. A submission that simply relays an existing service’s forecasts does not qualify for the main award. The committee may also recognize creative or efficient uses of AI in a separate award.</p>
+                        <p>For award review, describe which data your team selected, how you built and updated the model, and what you learned from its live forecasts. Disclose the AI tools you used, what they did, and which decisions your team made. Explain any new or unusual sources, how you converted them into predictors, and what you learned about their forecasting value.</p>
+                        <h4 class="text-xl font-bold text-gray-900 pt-3">Appendix</h4>
+                        <p><a class="text-[#315f86] font-semibold hover:underline" href="challenge-stock-list.html">Submission format, scoring details, and stock list</a></p>
+                    </section>
+                </div>
+            </section>
         </div>
-
         <!-- Contact note -->
         <p class="text-center text-gray-600 text-base mt-4">
-            Please reach out to <a href="mailto:staix.contact@gmail.com" class="text-[#315f86] font-semibold">staix.contact@gmail.com</a> if you have any questions about the data challenge.
+        Please reach out to <a class="text-[#315f86] font-semibold" href="mailto:staix.contact@gmail.com">staix.contact@gmail.com</a> if you have any questions about the data challenge.
         </p>
     </main>
 

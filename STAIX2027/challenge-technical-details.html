@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MNWMDVH7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI agent technical details | STAI-X Challenge 2027</title>
+    <meta name="description" content="AI agent submission and technical requirements for STAI-X 2027.">
+    <link rel="icon" type="image/png" href="../img/staix-logo.png">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B4T6CHG4PS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-B4T6CHG4PS');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=Inter:wght@400;600;700;800&family=Open+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=2027-footer">
+    <link rel="stylesheet" href="challenge.css">
+    <script>
+        if (location.hash === '#stock-prediction') location.replace('challenge-stock-list.html');
+    </script>
+    <script src="resource-links.js" defer></script>
+</head>
+<body class="text-gray-900 flex flex-col min-h-screen">
+
+    <nav class="glass-nav fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <img src="../img/staix-logo.png" alt="STAI-X Logo" class="h-10 w-auto">
+                <span class="text-2xl font-semibold tracking-tight text-gray-900">STAI-X 2027</span>
+            </div>
+            <!-- Hamburger (mobile only) -->
+            <button id="nav-toggle" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <span class="block w-6 h-0.5 bg-gray-700 rounded"></span>
+                <span class="block w-6 h-0.5 bg-gray-700 rounded"></span>
+                <span class="block w-6 h-0.5 bg-gray-700 rounded"></span>
+            </button>
+
+            <!-- Desktop links (hidden below lg) -->
+            <div class="hidden lg:flex items-center gap-x-6 text-sm font-medium text-gray-600 leading-tight text-center">
+                <a href="index.html" class="nav-link hover:text-gray-900">Home</a>
+                <a href="challenge.html" class="nav-link text-[#4682B4]">Challenge</a>
+                <a href="organizers.html" class="nav-link hover:text-gray-900">Organizers</a>
+                <div class="relative group">
+                    <button type="button" class="nav-link cursor-pointer" aria-controls="cfp-desktop-menu">Call for Papers<br>&amp; Late-Breaking Extended Abstracts ▾</button>
+                    <div id="cfp-desktop-menu" class="absolute left-0 top-full hidden group-hover:block group-focus-within:block pt-2 z-50">
+                        <div class="bg-white rounded-lg shadow-lg border border-gray-100 min-w-[180px]">
+                            <a href="call-for-papers.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#4682B4] rounded-t-lg">Call for Papers &amp; Late-Breaking Extended Abstracts</a>
+                            <a href="submission-guide.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#4682B4]">Submission Guide</a>
+                            <a href="faq.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#4682B4] rounded-b-lg">FAQ</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="mailto:staix.contact@gmail.com" class="nav-link text-gray-500 hover:text-gray-600">Contact</a>
+            </div>
+        </div>
+
+        <!-- Mobile menu (hidden at lg+) -->
+        <div id="mobile-menu" class="lg:hidden px-6 text-sm font-medium text-gray-600">
+            <a href="index.html" class="block py-2 nav-link">Home</a>
+            <a href="challenge.html" class="block py-2 nav-link text-[#4682B4]">Challenge</a>
+            <a href="organizers.html" class="block py-2 nav-link">Organizers</a>
+            <div>
+                <button type="button" class="mobile-submenu-toggle w-full text-left py-2 nav-link flex justify-between items-center" aria-controls="cfp-mobile-menu" aria-expanded="false">
+                    Call for Papers &amp; Late-Breaking Extended Abstracts
+                    <svg class="w-4 h-4 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div id="cfp-mobile-menu" class="mobile-submenu pl-4">
+                    <a href="call-for-papers.html" class="block py-2 nav-link">Call for Papers &amp; Late-Breaking Extended Abstracts</a>
+                    <a href="submission-guide.html" class="block py-2 nav-link">Submission Guide</a>
+                    <a href="faq.html" class="block py-2 nav-link">FAQ</a>
+                </div>
+            </div>
+            <a href="mailto:staix.contact@gmail.com" class="block py-2 nav-link text-gray-500">Contact</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-6 md:px-12 mt-24 mb-24 w-full" id="main">
+        <div class="space-y-12">
+            <h1 class="hero-title text-4xl md:text-5xl font-bold text-gray-950">Technical details</h1>
+            <section id="ai-agent" class="scroll-mt-28 glass-card p-8 md:p-10 space-y-4 text-gray-700 text-base md:text-lg leading-relaxed">
+                <h2 class="section-heading">AI Agent Challenge</h2>
+                <h3 class="text-xl font-bold text-gray-900 pt-3" id="agent-submission">Competition platform details</h3>
+                <p>Submit one repository with a fixed final commit, a technical report, and a demonstration through the submission channel. Include an environment lockfile or container, a README with model and tool versions, and instructions for running the agent. Your latest valid submission before the deadline is your final entry.</p>
+                <p>Your agent must run from a single command and complete each evaluation without human intervention. Use the following interface:</p>
+                <pre class="overflow-x-auto rounded-xl bg-white/60 p-4 text-sm">
+<code>run_agent --input INPUT_DIR --output OUTPUT_DIR</code></pre>
+                <div class="overflow-x-auto rounded-xl">
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Output file</th>
+                                <th scope="col">Required content</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>report.pdf or report.html</td>
+                                <td>Per-paper review covering all applicable tiers and the requested stage, with the main contribution, strengths, limitations, evidence, recommendations, and uncertainty.</td>
+                            </tr>
+                            <tr>
+                                <td>reproduction.json</td>
+                                <td>Every reproduction target, reported value, tolerance, rerun result, outcome, explanation, and path to execution evidence.</td>
+                            </tr>
+                            <tr>
+                                <td>assessment.json</td>
+                                <td>The proposed schema includes paper ID, review stage, contribution assessment, recommendation, uncertainty, and finding IDs. Screening records use advance / do_not_advance / uncertain. Any numerical score and its interpretation remain to be agreed.</td>
+                            </tr>
+                            <tr>
+                                <td>findings.jsonl</td>
+                                <td>One finding per line with tier, claim, evidence location, source or execution record, and uncertainty.</td>
+                            </tr>
+                            <tr>
+                                <td>run_manifest.json</td>
+                                <td>Final commit; model, prompt, tool and dependency versions; settings; input identifiers; resource use; source access records; execution errors.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 pt-3">Technical report</h3>
+                <p>Describe your agent’s approach, its definitions of scientific quality and contribution, and how it handles uncertainty. Explain its role in human editorial review. Include the models and prompts, tests on sample papers, resource use, and limitations such as sensitivity to presentation, run-to-run variability, or information recovered from online searches.</p>
+                <h3 class="text-xl font-bold text-gray-900 pt-3">Models and resources</h3>
+                <p>You may use publicly accessible models (e.g., ChatGPT, Claude Code) and open-source components. Disclose model and tool versions, prompts, external assistance, and costs. Hosted services must be available to organizers under the access policy for each paper package.</p>
+                <p>The proposed resource limits are two hours and 1,000,000 input and output tokens combined per paper. The proposed organizer environment uses CPUs and hosted models, with no local GPU. The platform documentation will specify CPU, memory, network access, supported tools, and final resource limits.</p>
+                <p>Code and prompts remain fixed during scored evaluation. Organizers may rerun entries to verify results.</p>
+                <p><a class="text-[#315f86] font-semibold hover:underline" href="challenge.html#ai-agent">Back to AI Agent Challenge participation rules</a></p>
+            </section>
+            <p id="stock-prediction" class="scroll-mt-28"><a class="text-[#315f86] font-semibold hover:underline" href="challenge-stock-list.html">Pharmaceutical Stock Prediction appendix</a></p>
+        </div>
+    </main>
+
+    <footer class="mt-auto py-12 border-t border-gray-100 bg-white/80 backdrop-blur-md text-xs text-gray-500">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>STAI-X<span>'27</span></h3>
+          <p>
+            To integrate statistics and artificial intelligence to accelerate trustworthy cross-domain discovery, innovation, and real-world impact.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <div class="footer-pages-grid">
+            <a href="index.html">Home</a>
+            <a href="challenge.html">Challenge</a>
+            <a href="organizers.html">Organizers</a>
+            <a href="call-for-papers.html">Call for Papers &amp; Late-Breaking Extended Abstracts</a>
+            <a href="submission-guide.html">Submission Guide</a>
+            <a href="faq.html">FAQ</a>
+            <a href="mailto:staix.contact@gmail.com">Contact</a>
+          </div>
+        </div>
+        <div class="footer-contact" data-volunteers>
+          <h4>Volunteers</h4>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>For inquiries about the conference:</p>
+          <p><a href="mailto:staix.contact@gmail.com">staix.contact@gmail.com</a></p>
+          <p style="margin-top: 16px;">University of Chicago<br>Chicago, IL</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2027 STAI-X. All rights reserved.</p>
+        <p>In association with <a href="https://StatsUpAI.org" style="color: #4682B4;">StatsUpAI.org</a></p>
+      </div>
+    </div>
+  </footer>
+
+
+    <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="bjb2Q2kGhWxjN60LnmpUD";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+    <script>
+  document.getElementById('nav-toggle').addEventListener('click', function() {
+    var isOpen = document.getElementById('mobile-menu').classList.toggle('open');
+    this.setAttribute('aria-expanded', String(isOpen));
+  });
+</script>
+    <script>
+        document.querySelectorAll('.mobile-submenu-toggle').forEach(function (button) {
+            button.addEventListener('click', function () {
+                var isOpen = this.nextElementSibling.classList.toggle('open');
+                this.setAttribute('aria-expanded', String(isOpen));
+                this.querySelector('svg').classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>
