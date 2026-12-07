@@ -1,0 +1,201 @@
+---
+title: "STAI-X 2026 Proceedings Published in PMLR"
+image: figures/2026-staix-proceedings.png
+description: "The STAI-X 2026 proceedings, featuring 38 papers, are now published as Volume 335 of the Proceedings of Machine Learning Research (PMLR)."
+author:
+  - name: "StatsUpAI"
+categories:
+  - Announcements
+  - Publications
+date: "2026-12-06"
+
+format:
+  html:
+    page-layout: full
+    toc: false
+    theme: none
+    title-block-style: none
+    include-in-header: hide-title-block.html
+---
+```{=html}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAI-X 2026 Proceedings &mdash; StatsUpAI</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #16213e;
+      --navy-deep: #1a1a2e;
+      --steel: #4682B4;
+      --coral: #E07A5F;
+      --paper: #f4f7fb;
+      --ink: #18324d;
+      --text: #2d3440;
+      --muted: #697686;
+      --rule: #dce4ef;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--paper);
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #fff;
+      box-shadow: 0 18px 60px rgba(16,47,79,0.10);
+    }
+
+    .masthead {
+      background: linear-gradient(90deg, var(--navy-deep), var(--navy));
+      color: #fff;
+      padding: 44px 56px 36px;
+      border-bottom: 5px solid var(--coral);
+    }
+    .eyebrow {
+      color: var(--coral);
+      font-size: 0.82em;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .masthead h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.1;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .masthead .sub {
+      color: #c7d4e3;
+      font-size: 1.1em;
+      max-width: 780px;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-bottom: 1px solid var(--rule);
+    }
+    .fact {
+      padding: 20px 22px;
+      border-right: 1px solid var(--rule);
+    }
+    .fact:last-child { border-right: none; }
+    .fact-label {
+      font-size: 0.72em;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .fact-value {
+      font-weight: 700;
+      color: var(--steel);
+      line-height: 1.4;
+      margin-top: 4px;
+    }
+
+    .content { padding: 44px 56px 56px; }
+    .content h2 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      color: var(--ink);
+      font-size: 1.6em;
+      margin: 34px 0 12px;
+    }
+    .content h2:first-child { margin-top: 0; }
+    .content p { margin-bottom: 14px; }
+    .content ul { margin: 0 0 14px 22px; }
+    .content li { margin-bottom: 6px; }
+    .content a { color: var(--steel); }
+
+    table.dates {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 18px;
+    }
+    table.dates td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    table.dates td:first-child {
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      width: 38%;
+    }
+
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .content a.btn-primary { background: var(--coral); color: #fff; }
+    .content a.btn-primary:hover { background: #d86f54; }
+    .content a.btn-outline { border: 2px solid var(--steel); color: var(--steel); }
+    .content a.btn-outline:hover { background: #eef4fa; }
+
+    @media (max-width: 760px) {
+      .masthead, .content { padding-left: 20px; padding-right: 20px; }
+      .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .fact:nth-child(2) { border-right: none; }
+      .fact:nth-child(-n+2) { border-bottom: 1px solid var(--rule); }
+      table.dates td:first-child { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="eyebrow">PMLR Volume 335</div>
+    <h1>STAI-X 2026 Proceedings Published</h1>
+    <p class="sub">The StatsUpAI Interest Group of the American Statistical Association (ASA) is pleased to share that the STAI-X 2026 proceedings, featuring 38 papers, are now published in the Proceedings of Machine Learning Research (PMLR).</p>
+  </header>
+
+  <section class="facts">
+    <div class="fact"><div class="fact-label">Published</div><div class="fact-value">December 4, 2026</div></div>
+    <div class="fact"><div class="fact-label">Series</div><div class="fact-value">PMLR, Volume 335</div></div>
+    <div class="fact"><div class="fact-label">Papers</div><div class="fact-value">38 papers</div></div>
+    <div class="fact"><div class="fact-label">Conference</div><div class="fact-value">August 1, 2026, Harvard University</div></div>
+  </section>
+
+  <main class="content">
+    <h2>Explore the STAI-X 2026 Proceedings</h2>
+    <p>The 38 papers in the STAI-X 2026 proceedings explore how statistics and AI can advance one another, spanning theoretical foundations, methodological innovation, and scientific applications. Highlights include:</p>
+    <ul>
+      <li><strong>Statistical foundations and methods.</strong> Advances in deep learning and high-dimensional modeling, with approaches to missing data, censoring, and heterogeneity.</li>
+      <li><strong>Trustworthy AI.</strong> Studies of uncertainty, fairness, and reliability under distribution shift, along with research on when synthetic data can support valid causal conclusions.</li>
+      <li><strong>AI for research.</strong> Reliable evaluation of automated data analysis, efficient benchmarking of large language models with statistical guarantees, and methods for coordinating multiple AI agents.</li>
+      <li><strong>Cross-domain discovery.</strong> Applications spanning oncology evidence synthesis, gene expression prediction from tissue images, cross-species genomics, geophysics, and cosmology.</li>
+    </ul>
+
+    <div class="cta">
+      <a class="btn btn-primary" href="https://proceedings.mlr.press/v335/" target="_blank" rel="noopener">Read the proceedings</a>
+      <a class="btn btn-outline" href="../../../STAIX2026/index.html" target="_parent">STAI-X 2026 Website</a>
+    </div>
+  </main>
+
+</div>
+</body>
+</html>
+```
