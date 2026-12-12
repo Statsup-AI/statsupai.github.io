@@ -154,6 +154,23 @@ format:
     .content a.btn-outline { border: 2px solid var(--steel); color: var(--steel); }
     .content a.btn-outline:hover { background: #eef4fa; }
 
+    .figures { margin: 8px 0 10px; }
+    .figure-card {
+      margin: 0 0 22px;
+      padding: 12px;
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 6px 20px rgba(16,47,79,0.06);
+    }
+    .figure-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .figure-note { color: var(--muted); font-size: 0.9em; }
+
     @media (max-width: 760px) {
       .masthead, .content { padding-left: 20px; padding-right: 20px; }
       .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -188,6 +205,21 @@ format:
       <li><strong>AI for research.</strong> Reliable evaluation of automated data analysis, efficient benchmarking of large language models with statistical guarantees, and methods for coordinating multiple AI agents.</li>
       <li><strong>Cross-domain discovery.</strong> Applications spanning oncology evidence synthesis, gene expression prediction from tissue images, cross-species genomics, geophysics, and cosmology.</li>
     </ul>
+
+    <h2>The 38 papers at a glance</h2>
+    <p class="figure-note">Click a figure to open it at full size.</p>
+    <div class="figures">
+      <figure class="figure-card">
+        <a href="figures/STAI-X_2026_topics_bubbles_1.png" target="_blank" rel="noopener">
+          <img src="figures/STAI-X_2026_topics_bubbles_1.png" alt="STAI-X 2026 at a glance: bubble chart of the 38 papers by topic group, and bar chart of papers by application area" loading="lazy" />
+        </a>
+      </figure>
+      <figure class="figure-card">
+        <a href="figures/STAI-X_2026_PMLR_v335_topic_map_1.png" target="_blank" rel="noopener">
+          <img src="figures/STAI-X_2026_PMLR_v335_topic_map_1.png" alt="STAI-X 2026 (PMLR Vol. 335): all 38 papers grouped by topic, with proceedings number and application setting" loading="lazy" />
+        </a>
+      </figure>
+    </div>
 
     <div class="cta">
       <a class="btn btn-primary" href="https://proceedings.mlr.press/v335/" target="_blank" rel="noopener">Read the proceedings</a>
