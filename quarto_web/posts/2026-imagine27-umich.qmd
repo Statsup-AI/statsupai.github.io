@@ -1,0 +1,50 @@
+---
+title: "IMAGINE 27: Intelligent Health & Biostatistics Conference at the University of Michigan"
+image: figures/2026-imagine27-flyer.png
+description: "The University of Michigan Department of Biostatistics hosts the inaugural IMAGINE 27 conference, May 23–25, 2027, in Ann Arbor. Proposal submissions are due January 15, 2027."
+author:
+  - name: "StatsUpAI"
+categories:
+  - Announcements
+  - Events
+date: "2026-12-18"
+---
+
+The **University of Michigan Department of Biostatistics** will host **IMAGINE 27** (*Intelligent Health & Biostatistics: Michigan Academia, Government & Industry Network Exchange*), an inaugural in-person conference held **May 23–25, 2027, in Ann Arbor, Michigan**.
+
+The conference brings together colleagues from academia, government, and industry to exchange new methods, tackle shared challenges, and build collaborations that advance health research and practice.
+
+![](figures/2026-imagine27-flyer.png){fig-alt="IMAGINE 27 conference flyer" width="100%"}
+
+## Schedule
+
+- **May 23:** Short courses and welcome reception
+- **May 24–25:** Main conference programming
+
+## Planned Conference Program
+
+- Pre-conference short courses
+- Scientific sessions and posters
+- Collaboration roundtable discussions
+- Artificial intelligence career panel
+- Welcome reception and conference banquet
+- Scientific themes include interpretable AI, clinical trials, health records, genomics, imaging, precision medicine, and more
+
+## Key Dates
+
+| Date | Milestone |
+|---|---|
+| **Jan. 15, 2027** | Proposal submissions due (invited sessions, short courses, and collaboration roundtables) |
+| Feb. 15, 2027 | Conference registration opens |
+| Mar. 12, 2027 | Poster abstracts due |
+| May 7, 2027 | Early registration deadline |
+
+## Keynote Speakers
+
+- **Keaven Anderson, PhD** — Merck & Co., Inc.; Scientific Associate Vice President for Methodology Research, Biostatistics
+- **Pandu Kulkarni, PhD** — Eli Lilly & Company; CEO, Aparito (subsidiary of Eli Lilly); Chief Analytics Officer for Research & Development; Senior Vice President for Statistics, Data & Analytics
+- **Susan A. Murphy, PhD** — Harvard University; Mallinckrodt Professor of Statistics and of Computer Science
+
+## Learn More
+
+To explore IMAGINE 27 and learn about proposal details, visit [sph.umich.edu/imagine](https://sph.umich.edu/imagine/index.html){target="_blank"}.
