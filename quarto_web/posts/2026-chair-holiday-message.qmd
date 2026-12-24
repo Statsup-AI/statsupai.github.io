@@ -1,0 +1,147 @@
+---
+title: "Reflection and Happy Holidays: A Message from 2026 Chair Peter X. Song"
+image: figures/PeterSong.png
+description: "As 2026 draws to a close, StatsUpAI Chair Peter X. Song reflects on a year of milestones, thanks our community, and shares warm wishes for the holiday season and the New Year."
+author:
+  - name: "Peter X. Song"
+categories:
+  - Announcements
+date: "2026-12-23"
+
+format:
+  html:
+    page-layout: full
+    toc: false
+    theme: none
+    title-block-style: none
+    include-in-header: hide-title-block.html
+---
+```{=html}
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@400;600;800&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #16213e;
+      --navy-deep: #1a1a2e;
+      --steel: #4682B4;
+      --coral: #E07A5F;
+      --paper: #f4f7fb;
+      --ink: #18324d;
+      --text: #2d3440;
+      --muted: #697686;
+      --rule: #dce4ef;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--paper);
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #fff;
+      box-shadow: 0 18px 60px rgba(16,47,79,0.10);
+    }
+
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      background: linear-gradient(90deg, var(--navy-deep), var(--navy));
+      color: #fff;
+      padding: 40px 56px;
+      border-bottom: 5px solid var(--coral);
+    }
+    .eyebrow {
+      color: var(--coral);
+      font-size: 0.82em;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .masthead h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.8rem);
+      line-height: 1.15;
+      font-weight: 800;
+    }
+    .masthead .date { color: #c7d4e3; margin-top: 10px; }
+    .masthead img {
+      flex: none;
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 3px solid rgba(255,255,255,0.85);
+    }
+
+    .letter {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.12rem;
+      line-height: 1.75;
+      padding: 48px 56px 56px;
+    }
+    .letter p { margin-bottom: 20px; }
+    .letter .salutation { font-size: 1.15em; font-weight: 700; color: var(--ink); }
+    .letter a { color: var(--steel); }
+    .letter .motto { font-style: italic; font-weight: 600; font-size: 1.12em; color: var(--steel); }
+    .signature { border-top: 1px solid var(--rule); padding-top: 20px; line-height: 1.5; }
+    .signature .name { font-size: 1.2em; font-weight: 700; color: var(--ink); }
+    .signature .role { font-size: 0.92em; color: var(--muted); }
+
+    @media (max-width: 640px) {
+      .masthead { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+      .masthead, .letter { padding-left: 22px; padding-right: 22px; }
+      .masthead img { width: 100px; height: 100px; }
+    }
+  </style>
+<div class="page">
+
+  <header class="masthead">
+    <div>
+      <div class="eyebrow">A Message from the Chair</div>
+      <h1>Reflection and Happy Holidays</h1>
+      <p class="date">December 23, 2026</p>
+    </div>
+    <img src="figures/PeterSong.png" alt="Peter X. Song">
+  </header>
+
+  <div class="letter">
+    <p class="salutation">Dear StatsUpAI Members,</p>
+
+    <p>As 2026 draws to a close, so does my term as Chair of StatsUpAI on December 31. It has been a great honor and privilege to lead this young, growing, and vibrant ASA Interest Group over the past year. I am deeply grateful to all members of the StatsUpAI Executive Committee for their unwavering support, dedication, and collegiality, and particularly to our Past Chair, Dr. Tian Zheng, for her invaluable guidance and encouragement throughout my term.</p>
+
+    <p>Looking back on 2026, we have much to celebrate. Together, we have achieved several significant milestones in advancing our mission to empower statisticians and biostatisticians to play a leading role in AI research, innovation, and education.</p>
+
+    <p>A major highlight of the year was the highly successful inaugural STAI-X 2026 Conference at Harvard University, under the outstanding leadership of Dr. Xihong Lin, whose vision, dedication, and tireless efforts were instrumental in making this landmark scientific event possible. The conference brought together more than 330 participants, attracted 223 research submissions and 109 data challenge teams, and culminated in the publication of 38 peer-reviewed papers in the Proceedings of Machine Learning Research (PMLR <a href="https://proceedings.mlr.press/v335/" target="_blank" rel="noopener" aria-label="STAI-X 2026 proceedings in PMLR">here</a>). On behalf of the StatsUpAI Interest Group, I would like to again thank the National Science Foundation for its support of STAIX 2026. See more details from the Amstat News article on STAIX (<a href="https://magazine.amstat.org/blog/2026/12/01/stai-x/" target="_blank" rel="noopener" aria-label="Amstat News article on STAI-X">here</a>).</p>
+
+    <p>Another highlight was our popular webinar program, led and organized by Dr. Wenyi Wang, who assembled an exceptional lineup of speakers for our two-webinar series on health data science and generative AI and statistics. These webinars have provided an excellent platform for scientific exchange, professional development, and community engagement.</p>
+
+    <p>We have also laid a strong foundation for exciting initiatives in 2027, including the inaugural AI Leadership Academy at Rice University and the second STAI-X Conference at the University of Chicago.</p>
+
+    <p>I would like to extend my heartfelt gratitude to our conference organizers, webinar speakers, volunteers, sponsors, and collaborators for their generous contributions of time, energy, expertise, and resources. Most importantly, I sincerely thank each of you, our StatsUpAI members, for your trust, enthusiasm, and tremendous support. It is your collective commitment that has enabled this young community to grow and thrive.</p>
+
+    <p>I am proud of what we have accomplished together and excited about what lies ahead. Let us continue to build an inclusive, collaborative, and forward-looking community that helps shape the future of statistics in the era of AI.</p>
+
+    <p>I wish you and your loved ones a joyful holiday season, a restful and rejuvenating winter break, and a happy, healthy, and prosperous New Year. I look forward to seeing many of you at STAI-X 2027 at the University of Chicago on August 6&ndash;7.</p>
+
+    <p class="motto">Together, we grow, innovate, and accomplish more!</p>
+
+    <p>With my warmest wishes and deepest gratitude,</p>
+
+    <div class="signature">
+      <div class="name">Peter X. Song</div>
+      <div class="role">2026 Chair, StatsUpAI</div>
+      <div class="role">American Statistical Association</div>
+    </div>
+  </div>
+
+</div>
+```
