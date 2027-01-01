@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>Paper spotlight · STAI-X 2026 Proceedings</title>
+  <meta name="description" content="Prepare a short research summary and featured image for your accepted STAI-X 2026 paper.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <link rel="canonical" href="https://statsupai.org/STAIX2026/proceedings/promotion/">
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./ui.css">
+  <script defer src="./art.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="eye" viewBox="0 0 24 24"><path d="M1.6 12S5.2 4.7 12 4.7s10.4 7.3 10.4 7.3-3.6 7.3-10.4 7.3S1.6 12 1.6 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m3.5 12.5 5.8 5.8 11-12"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6.3C9 4.1 6 4 2 4.7v14c4-.7 7-.6 10 1.5 3-2.1 6-2.2 10-1.5v-14c-4-.7-7-.6-10 1.6Zm0 0v14"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="11" rx="2"/><path d="M7 10v-3a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="../../index.html" class="brand" aria-label="STAI-X 2026 Proceedings">
+        <img src="./mark.svg" alt="">STAI-X 2026<span>Proceedings</span>
+      </a>
+      <nav aria-label="STAI-X">
+        <a href="../../proceedings.html">Proceedings</a>
+        <a href="./" aria-current="page">Paper spotlight</a>
+      </nav>
+      <button id="top-guide"><svg class="icon"><use href="#book"/></svg>Guidelines</button>
+    </div>
+  </header>
+  <main>
+    <noscript>JavaScript is required to use this submission form.</noscript>
+    <section class="hero">
+      <canvas id="wave" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1><span id="hero-title"></span><span class="period">.</span></h1>
+        <p class="intro" id="hero-description"></p>
+      </div>
+    </section>
+
+    <div class="wrap" id="availability" role="status" hidden>
+      <strong>Submissions are not open yet.</strong> You can preview your materials and save a draft in this browser. Nothing will be sent.
+    </div>
+    <div class="wrap author-layout" id="author" hidden>
+      <form id="submission" method="post" novalidate>
+        <section class="form-section" aria-labelledby="details-heading">
+          <h2 id="details-heading"><span class="num">01</span><span data-t="details"></span></h2>
+          <div class="fields paper-row">
+            <div class="field">
+              <label for="paper_id" data-t="paper_id"></label>
+              <input id="paper_id" name="paper_id" required maxlength="64" data-placeholder="idHint" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="title" data-t="title"></label>
+              <input id="title" name="title" required maxlength="300" data-placeholder="titleHint" autocomplete="off">
+            </div>
+          </div>
+          <div class="fields">
+            <div class="field">
+              <label for="author-name" data-t="author"></label>
+              <input id="author-name" name="author" required maxlength="140" data-placeholder="nameHint" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email" data-t="email"></label>
+              <input id="email" name="email" type="email" required maxlength="254" placeholder="name@university.edu" autocomplete="email">
+            </div>
+          </div>
+        </section>
+        <section class="form-section" aria-labelledby="material-heading">
+          <h2 id="material-heading"><span class="num">02</span><span data-t="materials"></span></h2>
+          <div class="field">
+            <div class="between">
+              <label for="summary" data-t="summary"></label>
+              <span id="count" class="helper">0 / 500</span>
+            </div>
+            <textarea id="summary" name="summary" rows="4" required data-placeholder="summaryHint" aria-describedby="count"></textarea>
+          </div>
+          <div class="field" id="image-field">
+            <div class="between">
+              <label for="image" data-t="image"></label>
+              <span class="helper" data-t="formats"></span>
+            </div>
+            <input type="file" id="image" name="image" class="sr-only" aria-label="Choose a featured image" accept="image/png,image/jpeg,.png,.jpg,.jpeg" aria-required="true">
+            <label id="drop" for="image">
+              <span class="round-icon"><svg class="icon"><use href="#upload"/></svg></span>
+              <span><strong data-t="choose"></strong> <span data-t="orDrop"></span></span>
+              <small data-t="ratio"></small>
+            </label>
+            <div class="chosen" hidden>
+              <img id="thumbnail" alt="">
+              <div><b id="filename"></b><small id="fileinfo"></small></div>
+              <button class="text-action" id="replace" type="button" data-t="replace"></button>
+              <button class="icon-btn" id="remove" type="button" data-label="remove"><svg class="icon"><use href="#close"/></svg></button>
+            </div>
+          </div>
+          <div class="field" id="alt-field" hidden>
+            <label for="alt" data-t="alt"></label>
+            <input id="alt" name="alt" maxlength="250" data-placeholder="altHint">
+          </div>
+        </section>
+        <div class="field">
+          <label class="consent"><input type="checkbox" id="consent" name="consent" required><span data-t="consent"></span></label>
+        </div>
+        <div class="form-bottom">
+          <button class="primary" type="submit" id="send" disabled><span data-t="send"></span><svg class="icon"><use href="#arrow"/></svg></button>
+          <button class="secondary" type="button" id="save" data-t="save"></button>
+        </div>
+        <p class="notice" id="form-notice" role="status"></p>
+      </form>
+      <aside>
+        <div class="preview-heading between">
+          <h2><svg class="icon"><use href="#eye"/></svg><span data-t="preview"></span></h2>
+          <button class="icon-btn" id="expand-preview" data-label="expand"><svg class="icon"><use href="#expand"/></svg></button>
+        </div>
+        <article class="card" id="preview">
+          <div class="visual">
+            <canvas id="knot" aria-hidden="true"></canvas>
+            <img id="feature" alt="" hidden>
+          </div>
+          <div class="card-body">
+            <h3 id="live-title"></h3>
+            <p id="live-summary"></p>
+          </div>
+          <div class="card-footer">
+            <span><img src="./mark.svg" alt="">STAI-X 2026</span>
+            <span id="live-id"></span>
+          </div>
+        </article>
+        <p class="privacy-note"><svg class="icon"><use href="#lock"/></svg>Your name and email stay off the spotlight card.</p>
+      </aside>
+    </div>
+
+    <section class="wrap receipt" id="receipt" hidden>
+      <div class="receipt-card">
+        <div class="round-icon"><svg class="icon"><use href="#check"/></svg></div>
+        <h2 data-t="received" tabindex="-1"></h2>
+        <p data-t="success"></p>
+        <dl>
+          <div><dt data-t="number"></dt><dd id="confirmation"></dd></div>
+          <div><dt data-t="paper_id"></dt><dd id="confirmation-paper"></dd></div>
+          <div><dt data-t="time"></dt><dd id="confirmation-time"></dd></div>
+        </dl>
+        <button class="primary" id="another"><span data-t="another"></span><svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap between"><span>STAI-X 2026 Proceedings</span><a href="mailto:staix.contact@gmail.com">staix.contact@gmail.com</a></div></footer>
+  <dialog id="modal" aria-labelledby="modal-heading">
+    <div class="between"><h2 id="modal-heading"></h2><button class="icon-btn" id="close-modal" data-label="close"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div id="guide" hidden>
+      <h3 data-t="details"></h3><p data-t="guidePaper"></p>
+      <h3 data-t="summary"></h3><p data-t="guideSummary"></p>
+      <h3 data-t="image"></h3><p data-t="guideImage"></p>
+      <h3 data-t="guideProcess"></h3><p data-t="guidePrivacy"></p>
+    </div>
+    <div id="expanded" hidden></div>
+  </dialog>
+</body>
+</html>
