@@ -1,9 +1,9 @@
 'use strict';
 const $ = (selector, root=document) => root.querySelector(selector);
 const all = (selector, root=document) => [...root.querySelectorAll(selector)];
-// Enable intake only after the private team's deployment has passed a live receipt test.
+// Author intake accepts anonymous submissions. All review data stays in private Drive.
 // This is a public web app URL. Never put a Drive folder ID or an access token here.
-const intakeURL = '';
+const intakeURL = 'https://script.google.com/macros/s/AKfycby9meiPjup_Wh56pktWBeDdMlry2kUfw9SubREXhrco5IYEQ--geBV7OTFQVR7oG3DfrA/exec';
 const accepting = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(intakeURL);
 const form = $('#submission');
 const modal = $('#modal');
@@ -34,7 +34,7 @@ const words = {
   guideSummary: 'Write in English. Use up to 500 characters, including spaces. Explain the main finding and its significance to a general reader. Avoid jargon, citations and unpublished details.',
   guideImage: 'Upload one still PNG or JPEG up to 5 MB, 24 megapixels and 12,000 pixels per side. Use an original figure or a visual you have permission to share. A wide image works best. Remove sensitive data, including location metadata.',
   guideProcess: 'After submission',
-  guidePrivacy: 'Keep your receipt number. Volunteers review in order of receipt. If a revision is requested, submit again with the same paper ID and email. Submissions are stored in a restricted Google Drive folder for review. Only materials approved by the organizers may be used for promotion. Saving a draft does not submit it.',
+  guidePrivacy: 'Keep your receipt number. The organizers review submissions in the order they arrive. If a revision is requested, submit again with the same paper ID and email. Your submission is stored in a private Google Drive folder accessible only to the designated reviewer. Only materials approved by the organizers may be used for promotion. Saving a draft does not submit it.',
   close: 'Close', received: 'Materials received',
   success: 'Keep your receipt number for reference. Your materials are in the review queue.',
   another: 'Submit another paper', number: 'Receipt', time: 'Received',
@@ -46,6 +46,7 @@ const words = {
   imageMissing: 'Please choose an image.',tooBig: 'The maximum image size is 5 MB.',
   tooManyPixels: 'Use up to 24 megapixels and 12,000 pixels per side.',
   consentMissing: 'Confirm permission before submitting.',
+  closed: 'Submissions are currently closed. Save your draft and contact staix.contact@gmail.com if you need help.',
   duplicate: 'This paper ID is already on file. For a requested revision, use the original email.',
   serverError: 'We could not confirm receipt. Save your draft and retry with the same details, or contact staix.contact@gmail.com.',
 };
