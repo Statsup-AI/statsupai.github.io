@@ -69,6 +69,11 @@ input::placeholder, textarea::placeholder {color: #8994aa; opacity: 1}
 input:not([type=checkbox],[type=file]):hover, textarea:hover {border-color: #98a5b9}
 input:not([type=checkbox],[type=file]):focus, textarea:focus, #image:focus-visible + #drop {border-color: #446cff; box-shadow: 0 0 0 3px #3860ff1a}
 .helper {font-size: 13px; color: #68758c}
+.image-heading, .image-label {flex-wrap: wrap; row-gap: 5px}
+.image-label {display: flex; align-items: center; column-gap: 14px}
+.examples-link {display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-block: -5px; font-size: 13.5px; font-weight: 560; color: var(--blue); white-space: nowrap}
+.examples-link .icon {width: 16px; height: 16px}
+.examples-link:hover, .examples-link:focus-visible {text-decoration: underline; text-underline-offset: 3px}
 #count {font-variant-numeric: tabular-nums}
 #drop {cursor: pointer; padding: 25px 14px; margin-top: 9px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; border-radius: 12px; border: 1.5px dashed #b8c7e4; background: #f8faff; color: #5e6b83; font-weight: 430; text-align: center}
 #drop:hover, #drop.dragging {border-color: var(--blue); background: #f0f5ff}
@@ -185,6 +190,8 @@ dialog.wide {width: min(94vw,1000px)}
 }
 @media(max-width: 520px) {
   .fields {grid-template-columns: 1fr}
+  .image-label {width: 100%; justify-content: space-between; column-gap: 6px}
+  .examples-link {min-height: 38px; margin-block: -8px; font-size: 13px}
   .helper {font-size: 12px}
   .intro {max-width: 92%}
   #wave {opacity: .4; right: -31%}

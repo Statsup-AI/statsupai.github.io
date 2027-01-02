@@ -86,8 +86,14 @@
             <textarea id="summary" name="summary" rows="4" required data-placeholder="summaryHint" aria-describedby="count"></textarea>
           </div>
           <div class="field" id="image-field">
-            <div class="between">
-              <label for="image" data-t="image"></label>
+            <div class="between image-heading">
+              <div class="image-label">
+                <label for="image" data-t="image"></label>
+                <a class="examples-link" href="https://drive.google.com/drive/folders/14YMjWd2VOleVPdynoc5ur1ZMQ2CRHIrY" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="15" height="15" rx="2.5"/><path d="m6 14 4-4 4 4 3-3 4 4M3 8v10a3 3 0 0 0 3 3h10"/><circle cx="16" cy="7.5" r="1.2"/></svg>
+                  View examples<span class="sr-only"> in Google Drive (opens in a new tab)</span>
+                </a>
+              </div>
               <span class="helper" data-t="formats"></span>
             </div>
             <input type="file" id="image" name="image" class="sr-only" aria-label="Choose a featured image" accept="image/png,image/jpeg,.png,.jpg,.jpeg" aria-required="true">
